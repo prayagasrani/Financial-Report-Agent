@@ -1,0 +1,19 @@
+{
+  "restatements": [
+    {
+      "company": "BGPL",
+      "fiscal_year": 2023,
+      "metric": "revenue",
+      "original": 2610.0,
+      "restated": 2585.0
+    }
+  ],
+  "narrative_inconsistencies": [
+    {
+      "company": "AURR",
+      "fiscal_year": 2024,
+      "claim": "ebitda_margin",
+      "claimed": 11.2
+    }
+  ]
+}

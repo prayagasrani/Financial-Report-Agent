@@ -1,0 +1,32 @@
+[
+  {
+    "ticker": "AURR",
+    "name": "Aurora Retail Ltd",
+    "sector": "Retail",
+    "shares_outstanding_crore": 50.0,
+    "aliases": [
+      "Aurora",
+      "Aurora Retail"
+    ]
+  },
+  {
+    "ticker": "BGPL",
+    "name": "Bharat GreenPower Ltd",
+    "sector": "Renewable Energy",
+    "shares_outstanding_crore": 120.0,
+    "aliases": [
+      "Bharat",
+      "Bharat GreenPower"
+    ]
+  },
+  {
+    "ticker": "CSSL",
+    "name": "Cobalt Software Systems Ltd",
+    "sector": "IT Services",
+    "shares_outstanding_crore": 30.0,
+    "aliases": [
+      "Cobalt",
+      "Cobalt Software Systems"
+    ]
+  }
+]

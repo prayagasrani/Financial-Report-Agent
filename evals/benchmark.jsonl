@@ -1,0 +1,30 @@
+{"id": "v01", "type": "value", "intent": "numeric", "question": "What was Aurora's net profit in FY2024?", "gt": ["AURR", 2024, "net_profit"]}
+{"id": "v02", "type": "value", "intent": "numeric", "question": "What was Cobalt's revenue in FY2024?", "gt": ["CSSL", 2024, "revenue"], "note": "reported in INR million"}
+{"id": "v03", "type": "value", "intent": "numeric", "question": "What was Bharat GreenPower's revenue in FY2023?", "gt": ["BGPL", 2023, "revenue"], "note": "restated figure"}
+{"id": "v04", "type": "value", "intent": "numeric", "question": "What was Aurora's EBITDA margin in FY2024?", "expected": 8.8}
+{"id": "v05", "type": "value", "intent": "numeric", "question": "What is the net profit margin of Cobalt in FY2023?", "expected": 13.68}
+{"id": "v06", "type": "value", "intent": "numeric", "question": "What is Bharat GreenPower's debt to equity ratio in FY2024?", "expected": 2.48}
+{"id": "v07", "type": "value", "intent": "numeric", "question": "What was Aurora's free cash flow in FY2024?", "expected": -20.0}
+{"id": "v08", "type": "value", "intent": "numeric", "question": "What was Cobalt's return on equity in FY2024?", "expected": 18.25}
+{"id": "v09", "type": "value", "intent": "numeric", "question": "How much interest expense did Bharat GreenPower pay in FY2024?", "gt": ["BGPL", 2024, "finance_costs"]}
+{"id": "v10", "type": "value", "intent": "numeric", "question": "What was Aurora's EPS in FY2023?", "gt": ["AURR", 2023, "eps"]}
+{"id": "v11", "type": "value", "intent": "numeric", "question": "What were Cobalt's employee expenses in FY2024?", "gt": ["CSSL", 2024, "employee_expenses"]}
+{"id": "v12", "type": "value", "intent": "numeric", "question": "What was Bharat GreenPower's capex in FY2024?", "gt": ["BGPL", 2024, "capex"]}
+{"id": "v13", "type": "value", "intent": "numeric", "question": "What was Aurora's revenue growth in FY2024?", "expected": 12.96}
+{"id": "v14", "type": "value", "intent": "numeric", "question": "What is Cobalt's current ratio in FY2024?", "expected": 3.49}
+{"id": "v15", "type": "value", "intent": "numeric", "question": "What were the total assets of Bharat GreenPower in FY2022?", "gt": ["BGPL", 2022, "total_assets"]}
+{"id": "c01", "type": "ranking", "intent": "comparison", "question": "Which company had the highest net margin in FY2024?", "expected_first": "Cobalt Software Systems Ltd"}
+{"id": "c02", "type": "ranking", "intent": "comparison", "question": "Which company has the highest ROE in FY2024?", "expected_first": "Cobalt Software Systems Ltd"}
+{"id": "c03", "type": "ranking", "intent": "comparison", "question": "Compare revenue growth across companies in FY2024", "expected_first": "Bharat GreenPower Ltd"}
+{"id": "t01", "type": "keywords", "intent": "trend", "question": "Any red flags for Aurora Retail?", "keywords": ["EBITDA margin fell", "net profit fell", "Free cash flow was negative"]}
+{"id": "t02", "type": "keywords", "intent": "trend", "question": "How has Bharat GreenPower's debt changed over the years?", "keywords": ["12,400.0", "Debt-to-equity rose", "Interest coverage"]}
+{"id": "t03", "type": "keywords", "intent": "trend", "question": "Any red flags for Cobalt?", "keywords": ["Employee costs grew", "EBITDA margin fell"]}
+{"id": "n01", "type": "retrieval", "intent": "narrative", "question": "What are the key risks for Bharat GreenPower?", "expected_ref": "BGPL-FY2024 §Risk Factors"}
+{"id": "n02", "type": "retrieval", "intent": "narrative", "question": "What is Cobalt's outlook for the next year?", "expected_ref": "CSSL-FY2024 §Outlook"}
+{"id": "n03", "type": "retrieval", "intent": "narrative", "question": "What does Aurora Retail do and how many stores does it operate?", "expected_ref": "AURR-FY2024 §Business Overview"}
+{"id": "n04", "type": "retrieval", "intent": "mixed", "question": "Why did Cobalt's revenue growth slow in FY2024?", "expected_ref": "CSSL-FY2024 §Management Discussion and Analysis"}
+{"id": "n05", "type": "retrieval", "intent": "narrative", "question": "What drove Bharat GreenPower's generation in FY2023?", "expected_ref": "BGPL-FY2023 §Management Discussion and Analysis"}
+{"id": "n06", "type": "retrieval", "intent": "narrative", "question": "What is Aurora's plan for new stores and cost efficiency?", "expected_ref": "AURR-FY2024 §Outlook"}
+{"id": "n07", "type": "retrieval", "intent": "narrative", "question": "Is Cobalt exposed to currency volatility risk?", "expected_ref": "CSSL-FY2024 §Risk Factors"}
+{"id": "n08", "type": "retrieval", "intent": "narrative", "question": "How much solar capacity did Bharat GreenPower commission in FY2022?", "expected_ref": "BGPL-FY2022 §Management Discussion and Analysis"}
+{"id": "q01", "type": "keywords", "intent": "quality", "question": "Were any figures restated or misreported?", "keywords": ["restated from 2,610.00", "EBITDA margin stood at 11.2%"]}

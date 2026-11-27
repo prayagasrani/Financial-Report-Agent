@@ -1,0 +1,3 @@
+# Keep generated sample data byte-identical across Windows and Linux (CI regenerates and diffs it)
+sample_data/** text eol=lf
+*.py text eol=lf
